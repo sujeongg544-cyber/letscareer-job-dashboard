@@ -1,13 +1,13 @@
 {
-  "syncedAt": "2026-12-17T02:58:37.004Z",
+  "syncedAt": "2026-12-18T01:55:39.832Z",
   "account": "letscareer.job",
   "campaignKeyword": "오공고",
   "startDate": "2026-01-01",
-  "mediaListed": 433,
-  "mediaCount": 434,
+  "mediaListed": 434,
+  "mediaCount": 435,
   "mediaRange": {
     "oldest": "2026-01-01",
-    "newest": "2026-12-16"
+    "newest": "2026-12-17"
   },
   "addedFromAds": 53,
   "mergedAdPosts": {
@@ -69,12 +69,12 @@
   },
   "insightErrors": [
     {
-      "error": "REELS | (#100) The Media Insights API does not support the follows metric for this media product type.",
+      "error": "REELS | (#100) The Media Insights API does not support the profile_visits metric for this media product type.",
       "posts": 4
     },
     {
-      "error": "REELS | (#100) The Media Insights API does not support the profile_visits metric for this media product type.",
-      "posts": 3
+      "error": "REELS | (#100) The Media Insights API does not support the follows metric for this media product type.",
+      "posts": 4
     },
     {
       "error": "AD | (#100) The Media Insights API does not support the views metric for this media product type.",
